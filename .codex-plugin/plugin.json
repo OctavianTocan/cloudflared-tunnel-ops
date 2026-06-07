@@ -1,0 +1,39 @@
+{
+  "name": "cloudflared-tunnel-ops",
+  "version": "1.0.0",
+  "description": "Operate Cloudflare cloudflared tunnels, DNS routes, Access gates, and localhost-only origins.",
+  "author": {
+    "name": "Octavian Tocan",
+    "url": "https://github.com/OctavianTocan"
+  },
+  "homepage": "https://github.com/OctavianTocan/cloudflared-tunnel-ops",
+  "repository": "https://github.com/OctavianTocan/cloudflared-tunnel-ops",
+  "license": "MIT",
+  "keywords": [
+    "cloudflare",
+    "cloudflared",
+    "tunnel",
+    "zero-trust",
+    "access",
+    "websocket"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Cloudflared Tunnel Ops",
+    "shortDescription": "Expose localhost apps through Cloudflare Tunnel.",
+    "longDescription": "Guides agents through installing cloudflared, creating named tunnels, routing DNS hostnames, adding Cloudflare Access gates, configuring browser-facing WSS URLs, and verifying local-only origins.",
+    "developerName": "Octavian Tocan",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/OctavianTocan/cloudflared-tunnel-ops",
+    "defaultPrompt": [
+      "Expose this app through Cloudflare Tunnel.",
+      "Verify this cloudflared hostname.",
+      "Fix this Cloudflare Access or WebSocket issue."
+    ],
+    "brandColor": "#F38020"
+  }
+}
